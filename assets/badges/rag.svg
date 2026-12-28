@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="49" height="20" role="img" aria-label="RAG">
+  <title>RAG</title>
+  <linearGradient id="bg" x2="0" y2="1">
+    <stop stop-color="#0e8b97"/><stop offset="1" stop-color="#076e7c"/>
+  </linearGradient>
+  <rect width="49" height="20" rx="3" fill="url(#bg)"/>
+  <g fill="none" stroke="#fff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 15H5.5V4h9v3M8 7h4m-4 3h1"/>
+    <circle cx="14" cy="11.5" r="3"/><path d="m16.3 13.8 2.4 2.4"/>
+  </g>
+  <text x="23" y="14" fill="#fff" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" textLength="21" lengthAdjust="spacingAndGlyphs">RAG</text>
+</svg>

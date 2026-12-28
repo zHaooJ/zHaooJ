@@ -2,13 +2,6 @@
 
 👋 我是 **zenghao**，写后端、做 AI Agent，也给 [DeerFlow](https://github.com/bytedance/deer-flow) 修并发问题。 &nbsp; ![主页浏览量](https://komarev.com/ghpvc/?username=zHaooJ&label=Profile+views&color=157e82&style=flat)
 
-## 🧰 技术栈
-
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/skills-mobile.svg">
-  <img width="100%" src="./assets/skills.svg" alt="语言 · Python、Java、TypeScript。后端 · FastAPI、Spring Boot、Redis。AI · MindSpore、MindNLP、Hugging Face、RAG、MCP。工具 · Docker、Git、GitHub、GitHub Actions、Linux。">
-</picture>
-
 ## 🔭 我的项目
 
 **[Open Source Scout](https://github.com/zHaooJ/open-source-scout-skill)** · [对话示例 ↗](https://github.com/zHaooJ/open-source-scout-skill/blob/main/examples/conversations.md)
@@ -108,6 +101,28 @@
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/zHaooJ/zHaooJ/profile-assets/activity-mobile.svg">
   <img width="100%" src="https://raw.githubusercontent.com/zHaooJ/zHaooJ/profile-assets/activity.svg" alt="过去 31 天的每日 GitHub 贡献次数和活跃天数">
 </picture>
+</p>
+
+## 🧰 技术栈
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=fff&amp;style=flat">
+  <img alt="Java" src="https://img.shields.io/badge/Java-E15A24?logo=openjdk&amp;logoColor=fff&amp;style=flat">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&amp;logoColor=fff&amp;style=flat">
+  <img alt="MindSpore" src="./assets/badges/mindspore.svg">
+  <img alt="MindNLP" src="./assets/badges/mindnlp.svg">
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&amp;logoColor=000&amp;style=flat">
+  <img alt="RAG" src="./assets/badges/rag.svg">
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-242938?logo=modelcontextprotocol&amp;logoColor=fff&amp;style=flat">
+  <br>
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&amp;logoColor=fff&amp;style=flat">
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-528D23?logo=springboot&amp;logoColor=fff&amp;style=flat">
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-D82C20?logo=redis&amp;logoColor=fff&amp;style=flat">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-176ED6?logo=docker&amp;logoColor=fff&amp;style=flat">
+  <img alt="Git" src="https://img.shields.io/badge/Git-E44C30?logo=git&amp;logoColor=fff&amp;style=flat">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?logo=github&amp;logoColor=fff&amp;style=flat">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&amp;logoColor=fff&amp;style=flat">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?logo=linux&amp;logoColor=000&amp;style=flat">
 </p>
 
 <picture>
