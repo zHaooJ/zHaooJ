@@ -22,7 +22,7 @@
   <img width="100%" src="https://raw.githubusercontent.com/zHaooJ/zHaooJ/profile-assets/community.svg" alt="DeerFlow 已合并的 PR、OpenViking 提交的 PR、MindSpore 已验收任务与 MindNLP Wizard 合作项目">
 </picture>
 
-### 昇思 MindSpore 社区
+### 华为昇思 MindSpore 社区
 
 **MindNLP Wizard 大模型合并引擎**<br>
 [社区任务 #1821](https://gitcode.com/mindspore/community/issues/1821) · [协作 PR #2765](https://github.com/candle-org/MindAct/pull/2765) · [模型与评测 ↗](https://huggingface.co/chenjingshen/Llama3-8B-merge-biomed-wizard)
