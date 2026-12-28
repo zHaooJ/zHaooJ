@@ -59,9 +59,9 @@
 | :--- | ---: | ---: | ---: | ---: |
 | [bytedance / deer-flow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3AzHaooJ) | 5 | 4 | 1 | 0 |
 | [volcengine / OpenViking](https://github.com/volcengine/OpenViking/pulls?q=is%3Apr+author%3AzHaooJ) | 3 | 0 | 2 | 1 |
-| [candle-org / applications](https://github.com/candle-org/applications/pulls?q=is%3Apr+author%3AzHaooJ) | 1 | 0 | 1 | 0 |
-| [candle-org / orange-pi-mindspore](https://github.com/candle-org/orange-pi-mindspore/pulls?q=is%3Apr+author%3AzHaooJ) | 1 | 0 | 1 | 0 |
-| **合计 · 4 个仓库** | 10 | 4 | 5 | 1 |
+| [candle-org / applications](https://github.com/candle-org/applications/pulls?q=is%3Apr+author%3AzHaooJ) | 1 | 1 | 0 | 1 |
+| [candle-org / orange-pi-mindspore](https://github.com/candle-org/orange-pi-mindspore/pulls?q=is%3Apr+author%3AzHaooJ) | 1 | 1 | 0 | 1 |
+| **合计 · 4 个仓库** | 10 | 6 | 5 | 1 |
 
 开放包含草稿，关闭仅统计未合并的 PR。
 
