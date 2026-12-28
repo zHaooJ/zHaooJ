@@ -24,7 +24,20 @@
 
 ## 🛠️ 开源贡献
 
-**请求迟迟不返回，究竟在等什么？** 下面是我在 [DeerFlow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3AzHaooJ) 修过的三个问题，相关 PR 均已合并。
+### 昇思 MindSpore 社区
+
+**MindNLP Wizard 大模型合并引擎** · [社区任务 #1821](https://gitcode.com/mindspore/community/issues/1821) · [协作 PR #2765](https://github.com/candle-org/MindAct/pull/2765)
+
+我和队友合作开发了 Wizard。它能直接合并同架构模型的权重，无需重新训练。我们在昇腾上用 DARE-TIES 合并了三个 Llama 3 8B 系列模型。[在 Hugging Face 查看模型和评测结果 ↗](https://huggingface.co/chenjingshen/Llama3-8B-merge-biomed-wizard)
+
+我还提交了两个 PR，对应的三项任务均已通过社区导师验收。
+
+- [PR #45](https://github.com/candle-org/applications/pull/45) **[BERT 情感分类](https://gitcode.com/mindspore/community/issues/1808)**。用 MindNLP 在 SST-2 数据集上实现了从模型训练到情感预测的完整流程。
+- [PR #135](https://github.com/candle-org/orange-pi-mindspore/pull/135) **香橙派 AIpro 端侧推理**。利用图像描述和音频转写文本实现[阿拉伯语问答](https://gitcode.com/mindspore/community/issues/1730)，并用 `mindspore.mint` [重写 ViT 推理示例](https://gitcode.com/mindspore/community/issues/1764)。
+
+### [DeerFlow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3AzHaooJ)
+
+**请求迟迟不返回，究竟在等什么？** 下面是我修过的三个问题，相关 PR 均已合并。
 
 - [#9641](https://github.com/bytedance/deer-flow/pull/9641) **等结束信号。** 生产者意外退出后，向 Redis 流补写 `END`，让所有客户端都能读到。
 - [#9670](https://github.com/bytedance/deer-flow/pull/9670) **等 MCP 会话。** 创建任务在启动前被取消时，唤醒所有等待该会话的调用方。
