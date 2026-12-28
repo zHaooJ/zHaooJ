@@ -18,10 +18,6 @@
 
 找开源知识库时，你想搜到原文，还是直接得到带出处的回答？我写了一个 Agent Skill，先问清用途，再核对候选项目的功能、许可证和部署要求。
 
-**[小苏 · xiaoSu](https://github.com/zHaooJ/xiaoSu)** · [20 条评测用例 ↗](https://github.com/zHaooJ/xiaoSu/blob/main/evals/eval_cases.json)
-
-小苏是一个能接入飞书和钉钉的企业 AI 助手 Demo。问年假有几天，它会查员工手册并附上出处。问上周有多少订单，它会调用模拟的订单接口。
-
 ## 🛠️ 开源贡献
 
 ### 昇思 MindSpore 社区
