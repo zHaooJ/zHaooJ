@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="252" viewBox="0 0 1000 252" role="img" aria-labelledby="title desc">
-  <title id="title">Hi, I'm zHaooJ</title>
+  <title id="title">Hi, I'm zenghao</title>
   <desc id="desc">AI Agents · Backend · Open Source. A little robot watches the sun set over a mountain lake.</desc>
   <style>
     @media (prefers-reduced-motion: no-preference) {
@@ -112,7 +112,7 @@
       <path d="M850 155l-5 16" stroke-width="17"/>
       <path d="M850 155l-5 16" stroke="#f9e4c5" stroke-width="9"/>
     </g>
-    <text x="57" y="119" fill="#f4f8ff" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="66" letter-spacing="-2.5">Hi, I'm <tspan fill="#ffcc88">zHaooJ</tspan></text>
+    <text x="57" y="119" fill="#f4f8ff" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="66" letter-spacing="-2.5">Hi, I'm <tspan fill="#ffcc88">zenghao</tspan></text>
     <g fill="#e1edf9" font-family="Consolas,Menlo,monospace" font-size="22">
       <path d="M62 151l9 8-9 8" fill="none" stroke="#76efcf" stroke-width="4"/>
       <text x="88" y="166" clip-path="url(#line)" textLength="429" lengthAdjust="spacingAndGlyphs">AI Agents · Backend · Open Source</text>
