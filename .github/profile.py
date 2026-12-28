@@ -1,27 +1,16 @@
 """Render dependency-free SVGs for the profile using the read-only Actions token."""
 import json
-import subprocess
-import time
 from collections import Counter
 from html import escape
 from math import ceil
 from pathlib import Path
 
+from pull_requests import USER, by_project, public_pulls, query
+
 OUT = Path("dist")
-USER = "zHaooJ"
 BG, LINE, WHITE, MUTED = "#101d36", "#2c4161", "#f3f7ff", "#b2c7e1"
 MINT, GOLD, BLUE, LILAC = "#78e5d0", "#ffbf7c", "#86bcff", "#c5acff"
 PALETTE = [BLUE, GOLD, MINT, LILAC, "#ff9393", "#8295b4"]
-
-
-def query(document):
-    for delay in [0, 3, 12]:
-        time.sleep(delay)
-        res = subprocess.run(["gh", "api", "graphql", "-f", "query=" + document],
-                             stdout=subprocess.PIPE)
-        if res.returncode == 0:
-            return json.loads(res.stdout)["data"]
-    raise RuntimeError("GitHub query failed. Keep the last complete set of graphics.")
 
 
 def load_data():
@@ -41,23 +30,8 @@ def load_data():
             for d in week["contributionDays"]][-31:]
     if len(days) != 31:
         raise RuntimeError("Incomplete contribution calendar")
-    prs = Counter()
-    cursor = None
-    while True:
-        result = query('''
-        query {
-          search(type:ISSUE, query:"author:LOGIN is:pr is:public", first:100, after:CURSOR) {
-            issueCount pageInfo { hasNextPage endCursor }
-            nodes { ... on PullRequest { state repository { nameWithOwner } } }
-          }
-        }'''.replace("LOGIN", USER).replace("CURSOR", json.dumps(cursor)))["search"]
-        for pr in result["nodes"]:
-            prs[pr["repository"]["nameWithOwner"].lower(), pr["state"]] += 1
-        if not result["pageInfo"]["hasNextPage"]:
-            break
-        cursor = result["pageInfo"]["endCursor"]
-    if sum(prs.values()) != result["issueCount"]:
-        raise RuntimeError("Incomplete public PR search")
+    prs = public_pulls()
+    projects = by_project(prs)
 
     languages, stars, cursor = Counter(), 0, None
     while True:
@@ -83,9 +57,9 @@ def load_data():
         if not repos["pageInfo"]["hasNextPage"]:
             break
         cursor = repos["pageInfo"]["endCursor"]
-    totals = [contributions["totalCommitContributions"], sum(prs.values()),
-              len({repo for repo, state in prs}), data["issues"]["issueCount"], stars]
-    return prs, totals, +languages, days
+    totals = [contributions["totalCommitContributions"], len(prs),
+              len(projects), data["issues"]["issueCount"], stars]
+    return projects, totals, +languages, days
 
 
 def txt(x, y, value, size=15, color=WHITE, weight=500, anchor="start"):
@@ -108,13 +82,13 @@ def save(name, mobile, w, h, title, contents):
     (OUT / (name + ("-mobile" if mobile else "") + ".svg")).write_text(svg, encoding="utf-8")
 
 
-def community(prs, mobile):
+def community(projects, mobile):
     # Community sign-off is separate from GitHub merge status. Sources are linked in README.
     accepted = (1808, 1730, 1764)
     collaborations = (1821,)
     cards = [
-        ("DeerFlow", prs["bytedance/deer-flow", "MERGED"], "已合并 PR", MINT),
-        ("OpenViking", prs["volcengine/openviking", "OPEN"], "Open PR", BLUE),
+        ("DeerFlow", projects["bytedance/deer-flow"]["MERGED"], "已合并 PR", MINT),
+        ("OpenViking", sum(projects["volcengine/OpenViking"].values()), "已提交 PR", BLUE),
         ("MindSpore", len(accepted), "已验收任务", GOLD),
         ("MindNLP Wizard", len(collaborations), "合作项目", LILAC),
     ]
@@ -200,8 +174,8 @@ def activity(days, mobile):
 
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
-    prs, totals, languages, days = load_data()
+    projects, totals, languages, days = load_data()
     for mobile in (False, True):
-        community(prs, mobile)
+        community(projects, mobile)
         stats(totals, languages, mobile)
         activity(days, mobile)

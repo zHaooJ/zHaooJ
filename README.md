@@ -15,11 +15,11 @@
 
 找开源知识库时，你想搜到原文，还是直接得到带出处的回答？我写了一个 Agent Skill，先问清用途，再核对候选项目的功能、许可证和部署要求。
 
-## 🛠️ 开源贡献
+## 🛠️ 精选贡献
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/zHaooJ/zHaooJ/profile-assets/community-mobile.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/zHaooJ/zHaooJ/profile-assets/community.svg" alt="DeerFlow 已合并的 PR、OpenViking 开放的 PR、MindSpore 已验收任务与 MindNLP Wizard 合作项目">
+  <img width="100%" src="https://raw.githubusercontent.com/zHaooJ/zHaooJ/profile-assets/community.svg" alt="DeerFlow 已合并的 PR、OpenViking 提交的 PR、MindSpore 已验收任务与 MindNLP Wizard 合作项目">
 </picture>
 
 ### 昇思 MindSpore 社区
@@ -48,6 +48,9 @@
 
 - [#9954](https://github.com/volcengine/OpenViking/pull/9954) **区分查询和文档。** 异步请求传递 `input_type`，让模型按用途生成向量。
 - [#9955](https://github.com/volcengine/OpenViking/pull/9955) **保留稀疏向量中的零值。** 解析时区分零值和缺失字段，保留第 0 维和零权重。
+
+<!-- public-prs:start -->
+<!-- public-prs:end -->
 
 ## 📊 GitHub 动态
 
