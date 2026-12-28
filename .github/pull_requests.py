@@ -86,7 +86,8 @@ def dashboard(pulls):
     projects = by_project(pulls)
     lines = [
         "## 🔀 公开 PR", "",
-        f"按目标仓库统计我提交的公开 PR。[查看全部 ↗](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3A{USER}+sort%3Acreated-desc)",
+        "按 GitHub 状态统计我发起的公开 PR。[昇思社区](#华为昇思-mindspore-社区)的任务验收单独记录。"
+        f"[查看全部 PR ↗](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3A{USER}+sort%3Acreated-desc)",
         "", "| 仓库 | 总计 | 合并 | 开放 | 关闭 |", "| :--- | ---: | ---: | ---: | ---: |",
     ]
     for name, counts in sorted(projects.items(), key=lambda p: (-sum(p[1].values()), p[0].lower())):
@@ -94,10 +95,19 @@ def dashboard(pulls):
         label = name.replace("/", " / ")
         lines.append(row(f"[{label}]({link})", counts))
     lines.append(row(f"**合计 · {len(projects)} 个仓库**", Counter(p["state"] for p in pulls)))
+    recent = pulls[:10]
+    visible, older = recent[:3], recent[3:]
     lines += ["", "开放包含草稿，关闭仅统计未合并的 PR。", "",
-              f"### 最近 {min(10, len(pulls))} 条 PR", "", "按创建时间倒序排列，日期采用北京时间。", "",
-              "<table>", "<thead><tr><th align=\"left\">项目与标题</th><th>状态</th></tr></thead>", "<tbody>"]
-    for pr in pulls[:10]:
+              f"### 最近 {len(recent)} 条 PR", "", *pr_table(visible)]
+    if older:
+        lines += ["", "<details>", f"<summary>查看其余 {len(older)} 条 PR</summary>", "",
+                  *pr_table(older), "", "</details>"]
+    return "\n".join(lines)
+
+
+def pr_table(pulls):
+    lines = ["<table>", '<thead><tr><th align="left">PR 与创建日期（北京时间）</th><th>状态</th></tr></thead>', "<tbody>"]
+    for pr in pulls:
         repo = pr["repository"]["nameWithOwner"]
         number = pr["number"]
         date = datetime.fromisoformat(pr["createdAt"]).astimezone(BEIJING).date()
@@ -109,7 +119,7 @@ def dashboard(pulls):
                      f'<strong>{label} #{number}</strong></a> · {date}<br>{title}</td>'
                      f'<td align="center" nowrap>{state.replace(" ", "&nbsp;")}</td></tr>')
     lines += ["</tbody>", "</table>"]
-    return "\n".join(lines)
+    return lines
 
 
 def update(path, pulls):

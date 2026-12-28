@@ -1,12 +1,8 @@
 <img src="./assets/hello.svg" width="100%" alt="Hi, I'm zenghao · AI Agents · Backend · Open Source">
 
-👋 我是 **zenghao**，写后端、做 AI Agent，也给 [DeerFlow](https://github.com/bytedance/deer-flow) 修并发问题。 &nbsp; ![主页浏览量](https://komarev.com/ghpvc/?username=zHaooJ&label=Profile+views&color=157e82&style=flat)
+👋 我是 **zenghao**，主要做 **AI Agent 和后端开发**。 &nbsp; ![主页浏览量](https://komarev.com/ghpvc/?username=zHaooJ&label=Profile+views&color=157e82&style=flat)
 
-## 🔭 我的项目
-
-**[Open Source Scout](https://github.com/zHaooJ/open-source-scout-skill)** · [对话示例 ↗](https://github.com/zHaooJ/open-source-scout-skill/blob/main/examples/conversations.md)
-
-找开源知识库时，你想搜到原文，还是直接得到带出处的回答？我写了一个 Agent Skill，先问清用途，再核对候选项目的功能、许可证和部署要求。
+我在开源社区做过[模型合并与端侧推理](#华为昇思-mindspore-社区)，也排查过 [Agent 请求卡住](#deerflow)和[稀疏向量丢失零值](#openviking)的问题。
 
 ## 🛠️ 精选贡献
 
@@ -17,19 +13,20 @@
 
 ### 华为昇思 MindSpore 社区
 
-**MindNLP Wizard 大模型合并引擎**<br>
-[社区任务 #1821](https://gitcode.com/mindspore/community/issues/1821) · [协作 PR #2765](https://github.com/candle-org/MindAct/pull/2765) · [模型与评测 ↗](https://huggingface.co/chenjingshen/Llama3-8B-merge-biomed-wizard)
-
-我和队友合作开发了 Wizard。它能直接合并同架构模型的权重，无需重新训练。我们在昇腾上用 DARE-TIES 合并了三个 Llama 3 8B 系列模型，并在 Hugging Face 发布了模型和评测结果。
-
-我还提交了两个 PR，对应的三项任务均已通过社区导师验收。
+**3 项任务已通过社区导师验收**，对应我提交的 2 个 PR。
 
 - [PR #45](https://github.com/candle-org/applications/pull/45) **[BERT 情感分类](https://gitcode.com/mindspore/community/issues/1808)**。用 MindNLP 在 SST-2 数据集上训练 BERT 并预测文本情感。
 - [PR #135](https://github.com/candle-org/orange-pi-mindspore/pull/135) **香橙派 AIpro 端侧推理**。利用图像描述和音频转写文本实现[阿拉伯语问答](https://gitcode.com/mindspore/community/issues/1730)，并用 `mindspore.mint` [重写 ViT 推理示例](https://gitcode.com/mindspore/community/issues/1764)。
 
+**合作开发 · MindNLP Wizard 大模型合并引擎**
+
+Wizard 能直接合并同架构模型的权重，无需重新训练。我和队友在昇腾上用 DARE-TIES 合并了三个 Llama 3 8B 系列模型，并在 Hugging Face 发布了[合并模型与评测结果](https://huggingface.co/chenjingshen/Llama3-8B-merge-biomed-wizard)。
+
+[社区任务 #1821](https://gitcode.com/mindspore/community/issues/1821) · [协作 PR #2765](https://github.com/candle-org/MindAct/pull/2765)
+
 ### [DeerFlow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3AzHaooJ)
 
-**请求迟迟不返回，究竟在等什么？** 下面是我修过的三个问题，相关 PR 均已合并。
+**Agent 请求迟迟不结束，究竟在等什么？** 我修复了下面三个问题，相关 PR 均已合并。
 
 - [#9641](https://github.com/bytedance/deer-flow/pull/9641) **等结束信号。** 生产者意外退出后，向 Redis 流补写 `END`，让所有客户端都能读到。
 - [#9670](https://github.com/bytedance/deer-flow/pull/9670) **等 MCP 会话。** 创建任务在启动前被取消时，唤醒所有等待该会话的调用方。
@@ -46,28 +43,35 @@
 
 ## 🔀 公开 PR
 
-按目标仓库统计我提交的公开 PR。[查看全部 ↗](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3AzHaooJ+sort%3Acreated-desc)
+按 GitHub 状态统计我发起的公开 PR。[昇思社区](#华为昇思-mindspore-社区)的任务验收单独记录。[查看全部 PR ↗](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3AzHaooJ+sort%3Acreated-desc)
 
 | 仓库 | 总计 | 合并 | 开放 | 关闭 |
 | :--- | ---: | ---: | ---: | ---: |
 | [bytedance / deer-flow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3AzHaooJ) | 5 | 4 | 1 | 0 |
 | [volcengine / OpenViking](https://github.com/volcengine/OpenViking/pulls?q=is%3Apr+author%3AzHaooJ) | 3 | 0 | 2 | 1 |
-| [candle-org / applications](https://github.com/candle-org/applications/pulls?q=is%3Apr+author%3AzHaooJ) | 1 | 1 | 0 | 1 |
-| [candle-org / orange-pi-mindspore](https://github.com/candle-org/orange-pi-mindspore/pulls?q=is%3Apr+author%3AzHaooJ) | 1 | 1 | 0 | 1 |
-| **合计 · 4 个仓库** | 10 | 6 | 5 | 1 |
+| [candle-org / applications](https://github.com/candle-org/applications/pulls?q=is%3Apr+author%3AzHaooJ) | 1 | 0 | 1 | 0 |
+| [candle-org / orange-pi-mindspore](https://github.com/candle-org/orange-pi-mindspore/pulls?q=is%3Apr+author%3AzHaooJ) | 1 | 0 | 1 | 0 |
+| **合计 · 4 个仓库** | 10 | 4 | 5 | 1 |
 
 开放包含草稿，关闭仅统计未合并的 PR。
 
 ### 最近 10 条 PR
 
-按创建时间倒序排列，日期采用北京时间。
-
 <table>
-<thead><tr><th align="left">项目与标题</th><th>状态</th></tr></thead>
+<thead><tr><th align="left">PR 与创建日期（北京时间）</th><th>状态</th></tr></thead>
 <tbody>
 <tr><td><a href="https://github.com/volcengine/OpenViking/pull/9955"><strong>volcengine / OpenViking #9955</strong></a> · 2026-12-27<br>fix(embedding): preserve zero indices and weights in VikingDB sparse vectors</td><td align="center" nowrap>🟢&nbsp;开放中</td></tr>
 <tr><td><a href="https://github.com/volcengine/OpenViking/pull/9954"><strong>volcengine / OpenViking #9954</strong></a> · 2026-12-27<br>fix(embedding): send input_type in async VikingDB requests</td><td align="center" nowrap>🟢&nbsp;开放中</td></tr>
 <tr><td><a href="https://github.com/bytedance/deer-flow/pull/9827"><strong>bytedance / deer-flow #9827</strong></a> · 2026-12-26<br>fix(sandbox): keep lease waiters off the default executor</td><td align="center" nowrap>🟣&nbsp;已合并</td></tr>
+</tbody>
+</table>
+
+<details>
+<summary>查看其余 7 条 PR</summary>
+
+<table>
+<thead><tr><th align="left">PR 与创建日期（北京时间）</th><th>状态</th></tr></thead>
+<tbody>
 <tr><td><a href="https://github.com/volcengine/OpenViking/pull/9862"><strong>volcengine / OpenViking #9862</strong></a> · 2026-12-25<br>docs(agents): clarify on-demand memory access in Codex</td><td align="center" nowrap>🔴&nbsp;已关闭</td></tr>
 <tr><td><a href="https://github.com/bytedance/deer-flow/pull/9670"><strong>bytedance / deer-flow #9670</strong></a> · 2026-12-23<br>fix(mcp): wake session waiters when reset cancels an owner before startup</td><td align="center" nowrap>🟣&nbsp;已合并</td></tr>
 <tr><td><a href="https://github.com/bytedance/deer-flow/pull/9641"><strong>bytedance / deer-flow #9641</strong></a> · 2026-12-23<br>fix(runtime): let all Redis stream readers finish after producer loss</td><td align="center" nowrap>🟣&nbsp;已合并</td></tr>
@@ -77,6 +81,8 @@
 <tr><td><a href="https://github.com/candle-org/applications/pull/45"><strong>candle-org / applications #45</strong></a> · 2026-01-24<br>基于MindSpore NLP实现text classification应用案例开发 #1808</td><td align="center" nowrap>🟢&nbsp;开放中</td></tr>
 </tbody>
 </table>
+
+</details>
 
 <!-- public-prs:end -->
 

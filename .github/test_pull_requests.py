@@ -36,6 +36,26 @@ class ProfileTests(unittest.TestCase):
         self.assertNotIn("Change 2<", text)
         self.assertLess(text.index("Change 12"), text.index("Change 3"))
 
+    def test_recent_preview_and_optional_disclosure(self):
+        for count in (1, 3, 4, 10, 12):
+            with self.subTest(count=count):
+                prs = [pull(i) for i in range(count, 0, -1)]
+                text = dashboard(prs)
+                visible, tag, older = text.partition("<details>")
+                limit = min(count, 10)
+                self.assertIn(f"### 最近 {limit} 条 PR", visible)
+                self.assertEqual(visible.count("<tr><td>"), min(count, 3))
+                self.assertTrue(visible.rstrip().endswith("</table>"))
+                self.assertEqual(bool(tag), count > 3)
+                if count > 3:
+                    self.assertIn(f"<summary>查看其余 {limit - 3} 条 PR</summary>", older)
+                    self.assertEqual(older.count("<tr><td>"), limit - 3)
+                    self.assertTrue(older.endswith("</table>\n\n</details>"))
+                for i, pr in enumerate(prs):
+                    url = f'/pull/{pr["number"]}"'
+                    self.assertEqual(visible.count(url), int(i < 3))
+                    self.assertEqual(older.count(url), int(3 <= i < 10))
+
     def test_keep_authored_text_and_refresh_status(self):
         with tempfile.TemporaryDirectory() as root:
             path = Path(root) / "README.md"
