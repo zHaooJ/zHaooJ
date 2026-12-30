@@ -47,11 +47,11 @@ Wizard 能直接合并同架构模型的权重，无需重新训练。我和队�
 
 | 仓库 | 总计 | 合并 | 开放 | 关闭 |
 | :--- | ---: | ---: | ---: | ---: |
-| [bytedance / deer-flow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3AzHaooJ) | 7 | 4 | 2 | 1 |
+| [bytedance / deer-flow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3AzHaooJ) | 7 | 5 | 1 | 1 |
 | [volcengine / OpenViking](https://github.com/volcengine/OpenViking/pulls?q=is%3Apr+author%3AzHaooJ) | 3 | 0 | 2 | 1 |
 | [candle-org / applications](https://github.com/candle-org/applications/pulls?q=is%3Apr+author%3AzHaooJ) | 1 | 0 | 1 | 0 |
 | [candle-org / orange-pi-mindspore](https://github.com/candle-org/orange-pi-mindspore/pulls?q=is%3Apr+author%3AzHaooJ) | 1 | 0 | 1 | 0 |
-| **合计 · 4 个仓库** | 12 | 4 | 6 | 2 |
+| **合计 · 4 个仓库** | 12 | 5 | 5 | 2 |
 
 开放包含草稿，关闭仅统计未合并的 PR。
 
@@ -61,7 +61,7 @@ Wizard 能直接合并同架构模型的权重，无需重新训练。我和队�
 <thead><tr><th align="left">PR 与创建日期（北京时间）</th><th>状态</th></tr></thead>
 <tbody>
 <tr><td><a href="https://github.com/bytedance/deer-flow/pull/10076"><strong>bytedance / deer-flow #10076</strong></a> · 2026-12-30<br>fix(scheduler): keep notification polling alive after dependency cancellation</td><td align="center" nowrap>🟢&nbsp;开放中</td></tr>
-<tr><td><a href="https://github.com/bytedance/deer-flow/pull/9992"><strong>bytedance / deer-flow #9992</strong></a> · 2026-12-29<br>fix(sandbox): keep acquire rollback off the default executor</td><td align="center" nowrap>🟢&nbsp;开放中</td></tr>
+<tr><td><a href="https://github.com/bytedance/deer-flow/pull/9992"><strong>bytedance / deer-flow #9992</strong></a> · 2026-12-29<br>fix(sandbox): keep acquire rollback off the default executor</td><td align="center" nowrap>🟣&nbsp;已合并</td></tr>
 <tr><td><a href="https://github.com/volcengine/OpenViking/pull/9955"><strong>volcengine / OpenViking #9955</strong></a> · 2026-12-27<br>fix(embedding): preserve zero indices and weights in VikingDB sparse vectors</td><td align="center" nowrap>🟢&nbsp;开放中</td></tr>
 </tbody>
 </table>
